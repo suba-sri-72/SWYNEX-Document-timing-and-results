@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS (console-reported),validation_output.webp – VCS console
+T02,Unknown input / X propagation,X,X,PASS (console-reported),"validation_output.webp – Expected=X, Observed=X"
+T03,Constraint violation,Invalid input rejected,Invalid value 2 rejected,PASS (console-reported),validation_output.webp – VCS console
