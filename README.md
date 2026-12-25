@@ -73,8 +73,7 @@ SWYNEX-VLSI-Task-04/
 │   └── timing_assumptions.md
 │
 └── validation/
-    ├── README.md
-    └── validation-template-completed.csv
+    └── validation-template-completed(2).csv
 ```
 
 ### 7. Evidence
